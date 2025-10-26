@@ -56,17 +56,6 @@ export default function HeroSection() {
             </span>
           </Link>
 
-          <Link
-            href="/dashboard"
-            className="group bg-white/80 backdrop-blur-md text-gray-800 px-10 py-5 rounded-2xl font-bold text-lg border border-white/20 shadow-2xl hover:shadow-xl transition-all duration-300 hover:scale-105 hover:-translate-y-1"
-          >
-            <span className="flex items-center gap-3">
-              📊 
-              <span className="bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent">
-                VIEW DASHBOARD
-              </span>
-            </span>
-          </Link>
         </div>
 
         {/* Enhanced stats with hover effects */}
