@@ -160,8 +160,7 @@ export default function ReportPage() {
     try {
       // Sign in anonymously if needed
       const userCredential = auth.currentUser || (await signInAnonymously(auth));
-      const user = userCredential.user || userCredential;
-
+      const user = 'user' in userCredential ? userCredential.user : userCredential;
       // Upload to Cloudinary
       let fileUrls: string[] = [];
       if (files.length > 0) {
